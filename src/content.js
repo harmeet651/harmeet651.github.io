@@ -78,6 +78,11 @@ export const experience = [
 
 export const education = [
   {
+    degree: 'Post Graduate Program, Generative AI for Business Applications',
+    school: 'The University of Texas at Austin',
+    period: '', // add the year, e.g. '2025'
+  },
+  {
     degree: "Master's in Computer Science",
     school: 'University of Southern California',
     period: '2019',
