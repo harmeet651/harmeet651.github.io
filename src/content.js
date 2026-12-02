@@ -80,7 +80,7 @@ export const education = [
   {
     degree: 'Post Graduate Program, Generative AI for Business Applications',
     school: 'The University of Texas at Austin',
-    period: '', // add the year, e.g. '2025'
+    period: 'Jun 2025 – Jan 2026',
   },
   {
     degree: "Master's in Computer Science",
