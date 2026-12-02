@@ -1,15 +1,15 @@
 // All site text lives here. Edit this file to update the portfolio.
-// Anything wrapped in [brackets] is a placeholder to replace with your résumé details.
 
 export const profile = {
   name: 'Harmeet Singh',
-  title: '[Software Engineer]',
-  location: '[City, State]',
+  title: 'Software Development Engineer at Microsoft',
+  location: 'Redmond, WA',
+  photo: '/profile.jpg',
   summary:
-    "[Two or three sentences about you: what you build, what you're good at, and what you're looking for next.]",
+    'I build backend services, APIs and AI tooling. Currently at Microsoft developing AI tools and services for internal teams, previously at Zillow and Amazon. M.S. in Computer Science from USC.',
   links: {
     github: 'https://github.com/harmeet651',
-    linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
+    linkedin: 'https://www.linkedin.com/in/harmeet651',
     email: '', // e.g. 'you@example.com' (shown publicly)
     resume: '', // e.g. '/resume.pdf' after adding the file to public/
   },
@@ -17,31 +17,85 @@ export const profile = {
 
 export const experience = [
   {
-    role: '[Job title]',
-    company: '[Company]',
-    period: '[Start] – [End]',
-    points: ['[What you built or owned, with impact]', '[Another highlight]'],
+    role: 'Software Development Engineer',
+    company: 'Microsoft',
+    location: 'Redmond, WA',
+    period: '2026 – Present',
+    points: ['Developing AI tools and services for internal teams.'],
   },
   {
-    role: '[Job title]',
-    company: '[Company]',
-    period: '[Start] – [End]',
-    points: ['[Highlight]'],
+    role: 'Software Development Engineer II',
+    company: 'Zillow',
+    period: 'Aug 2021 – Jan 2026',
+    points: [
+      'Led the design and development of microservices that fetch loan data from Salesforce, giving 100,000+ real estate agents lead updates through a status tracker.',
+      'Implemented GraphQL subgraphs and APIs that let agents download pre-approval letters, contributing to a 60% YoY revenue increase and $5M+ in closed leads and loans revenue.',
+      'Used AI coding tools such as Cursor to write authorization logic and tests across services.',
+      'Led user-story planning and drove intra- and inter-team collaboration using Agile practices.',
+      'Mentored 4 teammates through onboarding, coding practices and operational work.',
+    ],
+  },
+  {
+    role: 'Software Development Engineer',
+    company: 'Amazon',
+    location: 'Seattle, WA',
+    period: 'Mar 2020 – Aug 2021',
+    points: [
+      'Worked on a remote strategy service that provides content for the Amazon Home, Detail and Mobile pages.',
+      'Built and ran experiments with personalized and trending-data generator algorithms to serve high-quality shoppable images, using AWS Lambda, ECS and DynamoDB.',
+      'Led the worldwide rollout of card widgets across all AWS Regions, partnering with senior engineers and business teams to improve customer retention and reach.',
+      'Introduced profiling to JVM-based systems to track CPU utilization.',
+      'Rewrote existing features in TypeScript as part of an Amazon-wide platform migration, simplifying deployments and reaching 90%+ test coverage.',
+    ],
+  },
+  {
+    role: 'Software Developer Intern',
+    company: 'LoanBeam (NMS)',
+    location: 'Dallas, TX',
+    period: 'May 2019 – Aug 2019',
+    points: [
+      'Developed application modules, including the login system and REST API authentication, using Agile and TDD.',
+    ],
+  },
+  {
+    role: 'Research Developer',
+    company: 'USC Health Sciences Campus',
+    location: 'Los Angeles, CA',
+    period: 'Jul 2018 – Jun 2019',
+    points: [
+      "Programmed VR games for Parkinson's disease patients that train hand and leg movement, including virtual hands driven by brain activity and a word game for cognitive exercise.",
+    ],
+    link: { label: 'Watch demo', href: 'https://www.youtube.com/watch?v=UlrLAX55pvU' },
+  },
+  {
+    role: 'Researcher',
+    company: 'University of Delhi',
+    points: [
+      'Published research on an arithmetic formula that helps students solve math problems (IJARCET, ISSN 2278-1323).',
+    ],
   },
 ]
 
 export const education = [
   {
-    degree: '[Degree, Major]',
-    school: '[University]',
-    period: '[Year] – [Year]',
+    degree: "Master's in Computer Science",
+    school: 'University of Southern California',
+    period: '2019',
+  },
+  {
+    degree: 'B.Tech in Computer Science',
+    school: 'University of Delhi',
+    period: '2017',
   },
 ]
 
 export const skills = {
-  Languages: ['[Java]', '[JavaScript]', '[Python]', '[C#]'],
-  Frameworks: ['[React]', '[Node.js / Express]', '[Spring]', '[ASP.NET MVC]'],
-  Tools: ['[Git]', '[SQL Server]', '[PostgreSQL]', '[AWS]'],
+  Languages: ['Java', 'C#', 'Python', 'TypeScript', 'JavaScript', 'SQL', 'GraphQL', 'Terraform'],
+  Web: ['React', 'Next.js', 'Node.js', 'REST APIs', 'OAuth', 'HTML', 'CSS'],
+  'Cloud & Frameworks': ['AWS (Lambda, ECS, CDK, CloudFormation, CloudWatch)', 'Spring Boot', 'ASP.NET MVC'],
+  Databases: ['DynamoDB', 'SQL Server', 'Oracle', 'PostgreSQL'],
+  'Testing & Tools': ['JUnit', 'TestNG', 'Mockito', 'Cypress', 'RestAssured', 'Git', 'Splunk', 'Prometheus', 'Datadog'],
+  'AI Tools': ['Prompt engineering', 'Cursor', 'ChatGPT', 'Codeium'],
 }
 
 const yt = (id) => `https://www.youtube.com/watch?v=${id}`
