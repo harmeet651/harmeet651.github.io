@@ -153,7 +153,6 @@ export const projects = [
     description: 'A runner game: dodge obstacles through a maze, with tutorial, respawns and countdown.',
     stack: ['Unity', 'C#'],
     code: gh('SpaceBall'),
-    demo: yt('1InCvmzD1pg'),
   },
   {
     name: 'FishyFlapper',
