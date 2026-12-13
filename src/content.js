@@ -169,8 +169,9 @@ export const projects = [
   },
   {
     name: 'WordPlay VR Site',
-    description: 'Landing website for the WordPlay VR game.',
+    description: "Website for WordPlay VR, a VR word game built at USC for Parkinson's patients.",
     stack: ['HTML', 'CSS', 'Bootstrap'],
     code: gh('WordPlay-Vr-Site'),
+    demo: yt('UlrLAX55pvU'),
   },
 ]
