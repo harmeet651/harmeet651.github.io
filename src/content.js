@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Harmeet Singh',
-  title: 'Software Development Engineer at Microsoft',
+  title: 'Software Development Engineer II at Microsoft',
   location: 'Redmond, WA',
   photo: '/profile.jpg',
   summary:
@@ -17,7 +17,7 @@ export const profile = {
 
 export const experience = [
   {
-    role: 'Software Development Engineer',
+    role: 'Software Development Engineer II',
     company: 'Microsoft',
     location: 'Redmond, WA',
     period: '2026 – Present',
