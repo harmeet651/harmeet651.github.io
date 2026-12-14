@@ -108,6 +108,13 @@ const gh = (repo) => `https://github.com/harmeet651/${repo}`
 
 export const projects = [
   {
+    name: 'WordPlay VR Site',
+    description: "Website for WordPlay VR, a VR word game built at USC for Parkinson's patients.",
+    stack: ['HTML', 'CSS', 'Bootstrap'],
+    code: gh('WordPlay-Vr-Site'),
+    demo: yt('UlrLAX55pvU'),
+  },
+  {
     name: 'FindPlaces',
     description: 'Search for nearby places and see details, photos and reviews from Google and Yelp.',
     stack: ['Node.js', 'Express', 'jQuery', 'Bootstrap', 'Google Places API', 'Yelp API'],
@@ -165,12 +172,5 @@ export const projects = [
     description: 'An Alexa skill that plays audio between parts of a conversation.',
     stack: ['Alexa Skills Kit', 'Node.js', 'AWS Lambda'],
     code: gh('alexaMentorPal'),
-  },
-  {
-    name: 'WordPlay VR Site',
-    description: "Website for WordPlay VR, a VR word game built at USC for Parkinson's patients.",
-    stack: ['HTML', 'CSS', 'Bootstrap'],
-    code: gh('WordPlay-Vr-Site'),
-    demo: yt('UlrLAX55pvU'),
   },
 ]
